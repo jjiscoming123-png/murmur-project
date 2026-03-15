@@ -14,7 +14,7 @@ export default function Page() {
     <>
       <nav className="fixed top-0 inset-x-0 z-50 bg-[var(--color-bg)]/80 backdrop-blur-sm border-b border-[var(--color-border)] px-6 py-4 flex items-center justify-between">
         <div className="flex items-center gap-2"><Logo size={22} /><span className="text-[11px] font-semibold text-[var(--color-silver)]/50 tracking-wider">MURMUR</span></div>
-        <a href="https://x.com/MurmurCoin" target="_blank" rel="noopener noreferrer" className="text-[11px] font-semibold text-black bg-[var(--color-silver)] px-4 py-1.5 rounded-full hover:bg-[var(--color-silver-dim)] transition-colors">Listen</a>
+        <a href="https://x.com/themurmur_" target="_blank" rel="noopener noreferrer" className="text-[11px] font-semibold text-black bg-[var(--color-silver)] px-4 py-1.5 rounded-full hover:bg-[var(--color-silver-dim)] transition-colors">Listen</a>
       </nav>
 
       <section className="min-h-[100svh] flex items-center justify-center px-6 pt-16 relative">
@@ -69,7 +69,7 @@ export default function Page() {
       <section className="py-20 md:py-28 px-6 text-center border-t border-[var(--color-border)]">
         <h2 className="text-3xl font-bold text-white mb-3">Can you <span className="text-[var(--color-silver)]">hear it?</span></h2>
         <p className="text-sm text-[var(--color-muted)] mb-8 max-w-sm mx-auto">If you have to ask what they&apos;re saying, you&apos;re not listening closely enough.</p>
-        <a href="https://x.com/MurmurCoin" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-black bg-[var(--color-silver)] px-6 py-3 rounded-full hover:bg-[var(--color-silver-dim)] transition-colors"><span>𝕏</span> Listen In</a>
+        <a href="https://x.com/themurmur_" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-black bg-[var(--color-silver)] px-6 py-3 rounded-full hover:bg-[var(--color-silver-dim)] transition-colors"><span>𝕏</span> Listen In</a>
       </section>
 
       <footer className="border-t border-[var(--color-border)] py-6 px-6 flex items-center justify-between">
